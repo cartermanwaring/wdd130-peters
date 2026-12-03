@@ -1,0 +1,31 @@
+/* ------------------ HEADER CSS (NOT AVAILABLE YET) --------------------- */
+
+/* -------------------------- MAIN CSS ----------------------------------- */
+main {
+    box-sizing: border-box;
+    background-color: black;
+    color: cadetblue;
+}
+#gear-heading {
+    text-align: center;
+}
+#gear-heading h1 {
+    font-size: 48px;
+    margin-bottom: 0;
+}
+#gear-heading p {
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+#gear-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 34px;
+}
+.gear-img, #section-1, #section-2 {
+    border: 2px solid gold;
+}
+
+/* ------------------ FOOTER CSS (NOT AVAILABLE YET) --------------------- */
