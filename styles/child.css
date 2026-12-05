@@ -4,7 +4,7 @@
 main {
     box-sizing: border-box;
     background-color: black;
-    color: cadetblue;
+    color: rgb(98, 216, 220);
     padding: 34px;
 }
 /* GEAR PAGE */
@@ -42,6 +42,15 @@ main {
 #highlights-heading h1 {
     text-align: center;
     font-size: 48px;
+}
+#highlights-subheading {
+    border: 2px solid gold;
+    margin-bottom: 34px;
+    text-align: center;
+}
+#highlights-subheading h2 {
+    font-size: 34px;
+    display: inline-block;
 }
 #highlights-main {
     display: grid;
