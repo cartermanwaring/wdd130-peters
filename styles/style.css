@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    background-color: #0b1026;
+    color: #e8ecf5;
+    font-family: 'Open Sans', Arial, sans-serif;
+}
+
+h1, h2 {
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 16px 40px;
+    background-color: #0b1026;
+    border-bottom: 2px solid gold;
+}
+
+header img {
+    width: 60px;
+    height: 60px;
+}
+
+nav ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #e8ecf5;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+main {
+    background-color: black;
+    color: rgb(98, 216, 220);
+    padding: 34px;
+}
+
+.hero {
+    border: 2px solid gold;
+    text-align: center;
+    padding: 50px 40px;
+    margin-bottom: 34px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0 0 12px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 800px;
+    margin: 12px auto;
+    line-height: 1.5;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 34px;
+}
+
+.cards article {
+    border: 2px solid gold;
+    text-align: center;
+    padding: 30px;
+}
+
+.cards h2 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.cards p {
+    font-size: 20px;
+}
+
+.cards a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 24px;
+    border: 2px solid gold;
+    border-radius: 6px;
+    color: gold;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.cards a:hover {
+    background-color: gold;
+    color: black;
+}
+
+footer {
+    background-color: #0b1026;
+    border-top: 2px solid gold;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
