@@ -1,33 +1,48 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
-    background-color: #0b1026;
+    background-color: #070b1d;
+    background-image:
+        radial-gradient(1px 1px at 25px 35px, #ffffff, transparent),
+        radial-gradient(1px 1px at 120px 80px, #cfd8ff, transparent),
+        radial-gradient(2px 2px at 170px 150px, #ffffff, transparent),
+        radial-gradient(1px 1px at 60px 170px, #e0b04c, transparent),
+        radial-gradient(1px 1px at 190px 20px, #ffffff, transparent),
+        linear-gradient(180deg, #070b1d 0%, #10183a 100%);
+    background-size: 200px 200px, 200px 200px, 200px 200px, 200px 200px, 200px 200px, 100% 100%;
+    background-attachment: fixed;
     color: #e8ecf5;
     font-family: 'Open Sans', Arial, sans-serif;
+    line-height: 1.6;
 }
 
 h1, h2 {
     font-family: 'Montserrat', Arial, sans-serif;
+    color: #e0b04c;
 }
 
 header {
     display: flex;
     align-items: center;
-    gap: 40px;
-    padding: 16px 40px;
-    background-color: #0b1026;
-    border-bottom: 2px solid gold;
+    justify-content: space-between;
+    padding: 18px max(24px, calc((100% - 1100px) / 2));
+    border-bottom: 1px solid rgba(224, 176, 76, 0.3);
 }
 
 header img {
-    width: 60px;
-    height: 60px;
+    display: block;
+    width: 56px;
+    height: 56px;
 }
 
 nav ul {
     display: flex;
-    gap: 32px;
+    gap: 28px;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -36,86 +51,123 @@ nav ul {
 nav a {
     color: #e8ecf5;
     text-decoration: none;
-    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
 }
 
 nav a:hover {
-    color: gold;
+    color: #e0b04c;
+    border-bottom-color: #e0b04c;
 }
 
 main {
-    background-color: black;
-    color: rgb(98, 216, 220);
-    padding: 34px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+    color: #e8ecf5;
 }
 
 .hero {
-    border: 2px solid gold;
     text-align: center;
-    padding: 50px 40px;
-    margin-bottom: 34px;
+    padding: 70px 40px;
+    margin-bottom: 40px;
+    border: 1px solid rgba(224, 176, 76, 0.5);
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(20, 27, 61, 0.9), rgba(11, 16, 38, 0.9));
+    box-shadow: 0 0 40px rgba(138, 180, 248, 0.15);
 }
 
 .hero h1 {
-    font-size: 48px;
-    margin: 0 0 12px;
+    font-size: 52px;
+    margin: 0 0 10px;
 }
 
 .hero p {
-    font-size: 20px;
-    max-width: 800px;
+    font-size: 18px;
+    max-width: 720px;
     margin: 12px auto;
-    line-height: 1.5;
+    color: #aeb7d0;
+}
+
+.hero p:first-of-type {
+    font-size: 22px;
+    color: #8ab4f8;
 }
 
 .cards {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 34px;
+    gap: 30px;
+}
+
+.cards article,
+.gear-img,
+#section-1,
+#section-2,
+#highlights-subheading,
+.highlights-card {
+    background-color: rgba(20, 27, 61, 0.85);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
 }
 
 .cards article {
-    border: 2px solid gold;
     text-align: center;
-    padding: 30px;
+    padding: 36px 30px;
+    border: 1px solid rgba(224, 176, 76, 0.5);
+    transition: transform 0.2s;
+}
+
+.cards article:hover {
+    transform: translateY(-4px);
 }
 
 .cards h2 {
-    font-size: 32px;
+    font-size: 28px;
     margin-top: 0;
 }
 
 .cards p {
-    font-size: 20px;
+    font-size: 18px;
+    color: #aeb7d0;
 }
 
 .cards a {
     display: inline-block;
-    margin-top: 10px;
-    padding: 10px 24px;
-    border: 2px solid gold;
-    border-radius: 6px;
-    color: gold;
+    margin-top: 12px;
+    padding: 12px 28px;
+    border-radius: 999px;
+    background-color: #e0b04c;
+    color: #070b1d;
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 700;
 }
 
 .cards a:hover {
-    background-color: gold;
-    color: black;
+    background-color: #f3c96a;
 }
 
 footer {
-    background-color: #0b1026;
-    border-top: 2px solid gold;
     text-align: center;
-    padding: 20px;
+    padding: 24px;
+    font-size: 14px;
+    color: #aeb7d0;
+    border-top: 1px solid rgba(224, 176, 76, 0.3);
+}
+
+footer p {
+    margin: 0;
 }
 
 @media (max-width: 700px) {
     header {
         flex-direction: column;
         gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
     }
 
     .cards {
