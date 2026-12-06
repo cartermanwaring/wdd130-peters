@@ -3,8 +3,8 @@
 /* -------------------------- MAIN CSS ----------------------------------- */
 main {
     box-sizing: border-box;
-    background-color: black;
-    color: rgb(98, 216, 220);
+    background-color: transparent;
+    color: #e8ecf5;
     padding: 34px;
 }
 /* GEAR PAGE */
@@ -26,7 +26,7 @@ main {
     gap: 34px;
 }
 .gear-img, #section-1, #section-2 {
-    border: 2px solid gold;
+    border: 1px solid rgba(224, 176, 76, 0.5);
 }
 #section-1, #section-2 {
     padding-left: 24px;
@@ -44,7 +44,7 @@ main {
     font-size: 48px;
 }
 #highlights-subheading {
-    border: 2px solid gold;
+    border: 1px solid rgba(224, 176, 76, 0.5);
     margin-bottom: 34px;
     text-align: center;
 }
@@ -58,7 +58,7 @@ main {
     gap: 34px;
 }
 .highlights-card {
-    border: 2px solid gold;
+    border: 1px solid rgba(224, 176, 76, 0.5);
     padding-left: 24px;
 }
 .highlights-card h2 {
