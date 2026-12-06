@@ -1,4 +1,4 @@
-/* ------------------ HEADER CSS (NOT AVAILABLE YET) --------------------- */
+/* ---- */
 
 /* -------------------------- MAIN CSS ----------------------------------- */
 main {
@@ -47,6 +47,11 @@ main {
     border: 1px solid rgba(224, 176, 76, 0.5);
     margin-bottom: 34px;
     text-align: center;
+    display: flex;
+    justify-content: center;
+}
+#highlights-subheading img {
+    margin-right: 20px;
 }
 #highlights-subheading h2 {
     font-size: 34px;
@@ -68,4 +73,4 @@ main {
     font-size: 24px;
 }
 
-/* ------------------ FOOTER CSS (NOT AVAILABLE YET) --------------------- */
+/* ------ */
